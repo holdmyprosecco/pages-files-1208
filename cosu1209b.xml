@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<cosu-config mode="custom">
+    <policies>
+        <user-restriction name="no_factory_reset" />
+        <user-restriction name="no_add_user" />
+        <disable-status-bar value="true" />
+    </policies>
+    <download-apps>
+        <app package-name="poc.kiosk" download-location="https://holdmyprosecco.github.io/pages-files-1208/kiosk1209b.apk" />
+    </download-apps>
+    <kiosk-apps>
+        <app package-name="poc.kiosk" />
+    </kiosk-apps>
+</cosu-config>
